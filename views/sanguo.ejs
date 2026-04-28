@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>蜀漢五虎將</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 32px;
+        }
+        h2 {
+            font-size: 28px;
+        }
+        ul {
+            font-size: 24px;
+            font-weight: bold;
+        }
+        li {
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>學號：S24113109</h1>
+    
+    <h2>蜀漢五虎將</h2>
+    
+    <ul>
+        <% heroes.forEach(function(hero) { %>
+            <li><%= hero %></li>
+        <% }); %>
+    </ul>
+
+</body>
+</html>
